@@ -91,6 +91,13 @@ Wiki: https://github.com/Public-Project-Area-Oragans/mf/wiki
 
 17종 산출물 문서가 docs/ 폴더와 Wiki에 동기화되어 있음.
 
+## Design System
+
+Always read DESIGN.md before making any visual or UI decisions.
+All font choices, colors, spacing, and aesthetic direction are defined there.
+Do not deviate without explicit user approval.
+In QA mode, flag any code that doesn't match DESIGN.md.
+
 ## Skill routing
 
 When the user's request matches an available skill, invoke it via the Skill tool. When in doubt, invoke the skill.
